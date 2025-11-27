@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 :root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial,
+    sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
@@ -33,6 +34,10 @@ a:hover {
   color: #fff;
   padding: 0.2rem 1rem;
   border-radius: 5px;
+}
+
+.btn:disabled {
+  background: #999;
 }
 
 .input {
